@@ -1,0 +1,21 @@
+addons:
+  - id: outlook-desktop-mcp
+    name: Outlook Desktop MCP
+    description: >
+      Connects AgentCore to your Outlook desktop via COM automation.
+      Enables email send/read/move/search, calendar, contacts, and tasks.
+    repo: Aanerud/agentcore-outlook-desktop-mcp
+    author: aaanerud
+    tags: [email, outlook, mcp, office, windows]
+    min_agentcore_version: "1.4.0"
+
+  - id: daily-email-digest
+    name: Daily Email Digest
+    description: >
+      Personalized daily email scanner and newsletter. Scans Inbox and Archive,
+      classifies emails, triages, then sends a personalized HTML newsletter.
+      Auto-discovers your profile via WorkIQ on first run.
+    repo: Aanerud/agentcore-daily-email-digest
+    author: aaanerud
+    tags: [email, digest, newsletter, productivity, outlook, personalization]
+    min_agentcore_version: "1.4.0"
